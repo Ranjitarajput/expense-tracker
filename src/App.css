@@ -1,0 +1,97 @@
+*{
+  padding: 0;
+  margin: 0;
+  box-sizing: border-box;
+}
+.homeContainer {
+  min-height: 100vh;
+  background-color: #323235;
+  color: white;
+}
+.formContainer form {
+  box-shadow: 1px 2px 3px rgb(170, 168, 168);
+  color: white;
+
+}
+
+.inputContainer {
+  position: relative;
+  margin-bottom: 1rem;
+  color: white;
+}
+
+.FormInput {
+  padding: .6rem;
+  border: none;
+  outline: none;
+  cursor: pointer;
+  font-size: 1rem;
+  background-color: #555558;
+  border-radius: .4rem;
+  width: 17rem;
+  
+  
+}
+.form-error {
+  font-size: .9rem;
+  color: rgb(228, 56, 56);
+  padding: 0;
+  margin: 0;
+  position: absolute;
+  top: 100%;
+ 
+
+}
+.FormInput::placeholder {
+  color: #999999;
+}
+
+.FormInput:focus {
+  box-shadow: .5px .5px 2px #bbbbbb;
+}
+
+.ExpendTableCotainer {
+  max-height: 400px; /* jitni height chahiye utni set karein */
+  overflow-y: auto;
+}
+.ExpendsContainer table, tr, th, td{
+  background-color: #333335 !important;
+  box-shadow: .5px .5px 2px rgb(170, 168, 168);
+ 
+  
+}
+
+.ExpendsContainer th, td {
+  padding: .6rem 1rem;
+  color: white !important;
+}
+
+.context-menu {
+  border: .1rem solid grey;
+  width: auto;
+  border-radius: .7rem;
+  padding: .3rem;
+  z-index: 1000;
+  position: absolute;
+  /* top: 100px;
+  left: 200px;   */
+  background-color: #222222;
+}
+
+.edit-btn {
+    cursor: pointer;
+    width: 4rem;
+
+}
+
+.edit-btn:hover {
+    background-color: #555558;
+}
+
+.delete-btn {
+  cursor: pointer;
+  width: 4rem;
+}
+.delete-btn:hover{
+    background-color: #555558;
+}
